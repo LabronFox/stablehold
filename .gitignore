@@ -1,0 +1,7 @@
+.env
+*.png
+screenshots/
+__pycache__/
+.venv/
+*.egg-info/
+uv.lock
